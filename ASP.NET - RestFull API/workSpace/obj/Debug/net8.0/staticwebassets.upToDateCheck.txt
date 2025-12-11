@@ -1,0 +1,14 @@
+wwwroot\images\Hp1.jpg
+wwwroot\images\Hp2.jpg
+wwwroot\images\Hp3.webp
+wwwroot\images\Hp4.webp
+wwwroot\images\Hp5.webp
+wwwroot\images\Hp6.webp
+wwwroot\images\Hp7.jpg
+wwwroot\images\Hp8.webp
+wwwroot\images\Hp9.webp
+wwwroot\images\Laptops.png
+wwwroot\Slider_img\Banal1.jpg
+wwwroot\Slider_img\Banal2.jpg
+wwwroot\Slider_img\Banal3.jpg
+wwwroot\Slider_img\Banal4.jpg
